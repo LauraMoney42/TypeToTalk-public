@@ -21,7 +21,7 @@
   <img src="media/typetotalk-demo.gif" width="258" alt="Typing a sentence, picking the Excited feeling and tapping Speak">
 </p>
 
-<p align="center"><a href="media/typetotalk-demo.mp4"><b>▶ Watch the full 55-second demo, with sound</b></a></p>
+<p align="center"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7539070014109409281/"><b>▶ Watch the full 55-second demo, with sound, on LinkedIn</b></a></p>
 
 ---
 
